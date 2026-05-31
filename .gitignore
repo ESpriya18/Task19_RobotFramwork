@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+venv/
+
+# Robot Framework Reports
+reports/
+log.html
+report.html
+output.xml
+
+# Screenshots
+screenshots/
+
+# IDE files
+.idea/
+
+#OS files
+.DS_Store
+Thumbs.db

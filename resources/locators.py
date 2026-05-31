@@ -1,0 +1,5 @@
+USERNAME_INPUT = "id=username"
+PASSWORD_INPUT = "id=password"
+LOGIN_BUTTON = "css:button[type='submit']"
+DASHBOARD_ELEMENT = "id=logout"
+LOGOUT_BUTTON = "id=logout"
